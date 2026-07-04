@@ -107,6 +107,7 @@ Failed              : 0
 Report Saved To     : reports/report.csv
 =======================================
 ```
+The framework was tested successfully on 1000 generated test cases for the Maximum Subarray Sum problem.
 
 If a mismatch occurs, the failing input, expected output and actual output are saved inside `failed_tests/`.
 
